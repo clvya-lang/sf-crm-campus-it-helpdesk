@@ -5,7 +5,7 @@
         "type": "Campus_HelpDesk_Ticket__c",
         "referenceId": "Campus_HelpDesk_Ticket__cRef1"
       },
-      "Name": "GPC-HD-2026-01",
+      "Name": "CMP-HD-2026-01",
       "Campus_Lab_Asset__c": "@Campus_Lab_Asset__cRef1",
       "Requester_Role__c": "Faculty",
       "Resolution_Status__c": "Resolved",

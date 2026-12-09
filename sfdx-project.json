@@ -5,7 +5,7 @@
       "default": true
     }
   ],
-  "name": "sf-crm-gpc-campus-it",
+  "name": "sf-crm-campus-it-helpdesk",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "68.0"

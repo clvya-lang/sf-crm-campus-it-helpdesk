@@ -7,7 +7,7 @@
     <formFactors>Large</formFactors>
     <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
     <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
-    <label>Georgia Perimeter College Campus IT CRM</label>
+    <label>Higher-Ed Campus IT Help Desk CRM</label>
     <navType>Standard</navType>
     <tabs>Campus_Lab_Asset__c</tabs>
     <tabs>Campus_HelpDesk_Ticket__c</tabs>
