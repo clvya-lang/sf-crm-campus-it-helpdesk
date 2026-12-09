@@ -1,0 +1,18 @@
+[
+  {
+    "sobject": "Campus_Lab_Asset__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Campus_Lab_Asset__c.json"
+    ]
+  },
+  {
+    "sobject": "Campus_HelpDesk_Ticket__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Campus_HelpDesk_Ticket__c.json"
+    ]
+  }
+]

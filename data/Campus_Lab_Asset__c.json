@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Campus_Lab_Asset__c",
+        "referenceId": "Campus_Lab_Asset__cRef1"
+      },
+      "Name": "Clarkston Lab PC-14",
+      "Building_Room__c": "Clarkston Bldg C - Rm 210",
+      "Device_Role__c": "Student Lab PC",
+      "Warranty_Active__c": true
+    }
+  ]
+}

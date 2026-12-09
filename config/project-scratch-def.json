@@ -1,0 +1,12 @@
+{
+  "orgName": "Georgia Perimeter College Campus IT CRM",
+  "edition": "Developer",
+  "features": [
+    "EnableSetPasswordInApi"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}

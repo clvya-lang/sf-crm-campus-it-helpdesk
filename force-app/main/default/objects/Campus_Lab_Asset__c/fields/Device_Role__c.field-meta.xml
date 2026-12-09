@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Device_Role__c</fullName>
+    <label>Device Role</label>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Student Lab PC</fullName>
+                <default>true</default>
+                <label>Student Lab PC</label>
+            </value>
+            <value>
+                <fullName>Instructor Podium</fullName>
+                <default>false</default>
+                <label>Instructor Podium</label>
+            </value>
+            <value>
+                <fullName>AV Projector</fullName>
+                <default>false</default>
+                <label>AV Projector</label>
+            </value>
+            <value>
+                <fullName>Campus Wi-Fi AP</fullName>
+                <default>false</default>
+                <label>Campus Wi-Fi AP</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
